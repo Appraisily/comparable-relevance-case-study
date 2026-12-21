@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Strong vs. Weak Auction Comparables: Four-Row Report-Case Audit Dataset"
+message: "If you use this dataset, please cite it using the metadata below."
+type: dataset
+authors:
+  - name: "Appraisily"
+    website: "https://appraisily.com"
+url: "https://appraisily.com/research/comparable-relevance-case-study"
+repository-code: "https://github.com/Appraisily/comparable-relevance-case-study"
+license: CC-BY-4.0
+date-released: 2026-10-27
+keywords:
+  - art appraisal
+  - comparable sales
+  - auction audit
+  - provenance
+  - valuation methodology
