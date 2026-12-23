@@ -5,6 +5,8 @@ Four-row audit comparing **case-specific comparable relevance scores** against *
 - **Full study & methodology:** https://appraisily.com/research/comparable-relevance-case-study
 - **Live CSV:** https://appraisily.com/data/research/comparable-relevance-case-study.csv
 - **Live JSON:** https://appraisily.com/data/research/comparable-relevance-case-study.json
+- **Zenodo DOI (versioned):** https://doi.org/10.5281/zenodo.25560080 ([Zenodo record](https://zenodo.org/records/25560080))
+- **Zenodo Concept DOI (all versions):** https://doi.org/10.5281/zenodo.25560079
 - **License:** CC BY 4.0 (attribution to Appraisily)
 
 ## Headline Findings

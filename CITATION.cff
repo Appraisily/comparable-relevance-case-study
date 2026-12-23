@@ -7,6 +7,14 @@ authors:
     website: "https://appraisily.com"
 url: "https://appraisily.com/research/comparable-relevance-case-study"
 repository-code: "https://github.com/Appraisily/comparable-relevance-case-study"
+doi: 10.5281/zenodo.25560080
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25560080
+    description: "Zenodo versioned dataset DOI"
+  - type: doi
+    value: 10.5281/zenodo.25560079
+    description: "Zenodo concept DOI (all versions)"
 license: CC-BY-4.0
 date-released: 2026-10-27
 keywords:
